@@ -1,0 +1,7 @@
+Nombre - Cantidad - Subtotal
+Monitor Samsung 24 - 4 - 480000.8
+Auriculares Sony - 2 - 70000.6
+Notebook Lenovo - 3 - 2700001.2
+Mouse Logitech - 1 - 15000.0
+
+TOTAL A PAGAR: $3265002.6

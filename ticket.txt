@@ -1,0 +1,6 @@
+Nombre - Cantidad - Subtotal
+Mouse Logitech - 10 - 150000.0
+Notebook Lenovo - 1 - 900000.4
+Teclado Redragon - 1 - 23000.1
+
+TOTAL A PAGAR: $1073000.5
